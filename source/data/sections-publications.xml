@@ -25,7 +25,7 @@
         <li>
           <a href="#wpxmlcom">Artikelen op XML.com</a>
         </li>
-        <li>Whitepapers:<ul>
+        <!--<li>Whitepapers:<ul>
             <li>
               <a href="#wp5">Content Packaging met Cocoon</a>
             </li>
@@ -42,7 +42,7 @@
               <a href="#wp4">Workshops en leuker vergaderen</a>
             </li>
           </ul>
-        </li>
+        </li>-->
       </ul>
       <br/>
       <hr/>
@@ -166,7 +166,7 @@
 
       <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
-      <a name="wp5"><!-- --></a>
+      <!--<a name="wp5"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Content Packaging met Cocoon</p>
       <p> Content Packaging is het proces om bij elkaar behorende content samen te pakken in een zip file. Deze wordt voorzien van een beschrijvend
         bestand (het manifest), zodat de ontvangende partij kan zien wat het krijgt. Vooral bij educatieve content is dit een veel gebruikt fenomeen.
@@ -182,9 +182,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp1"><!-- --></a>
+      <a name="wp1"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Medium neutrale contentproductie</p>
       <p> Het is niet eenvoudig om met behulp van XML-technologie educatieve content te produceren. We beginnen vaak met auteurs die weinig affiniteit
         met IT hebben. Daarna moet de content gesplitst en verrijkt worden om het op eenvoudige manier te kunnen hergebruiken. Aan het einde wordt er
@@ -206,9 +206,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp2"><!-- --></a>
+      <a name="wp2"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Schema's voor een XML-standaard</p>
       <p> Als bedrijven onderling formeel moeten communiceren, zullen ze dit proces vroeger of later willen automatiseren. In de meeste gevallen is
         dit een gecompliceerde en langdurige kwestie. Men moet het over veel dingen eens worden: functionaliteit, formaat, inhoud van de berichten, de
@@ -229,9 +229,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp3"><!-- --></a>
+      <a name="wp3"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Opslag en uitwisseling van metadata</p>
       <p> Metadata is overal: iedereen die wel eens een boek in een bibliotheek aan de hand van de catalogus heeft opgezocht, heeft met metadata
         gewerkt. Metadata zijn gegevens óver dingen. Metadata beschrijven, identificeren en/of classificeren dingen zodat ze makkelijker terug te
@@ -256,9 +256,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp4"><!-- --></a>
+      <a name="wp4"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Workshops en leuker vergaderen</p>
       <p> Dit heeft niets met Content Engineering of XML te maken. Maar... workshops zijn in een adviespraktijk een belangrijk en krachtig middel om
         informatie te vergaren en commitment te verkrijgen. </p>
@@ -280,7 +280,7 @@
         </li>
       </ul>
       <br/>
-      <hr/>
+      <hr/>-->
 
     </div>
   </section>
@@ -308,7 +308,7 @@
         <li>
           <a href="#wpxmlcom">Articles on XML.com</a>
         </li>
-        <li>Whitepapers:<ul>
+        <!--<li>Whitepapers:<ul>
             <li>
               <a href="#wp5">Content Packaging with Cocoon</a>
             </li>
@@ -319,7 +319,7 @@
               <a href="#wp2">Schemas for an XML standard</a>
             </li>
           </ul>
-        </li>
+        </li>-->
       </ul>
       <br/>
       <hr/>
@@ -440,7 +440,7 @@
 
       <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
-      <a name="wp5"><!-- --></a>
+      <!--<a name="wp5"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Content Packaging with Cocoon</p>
       <p> Content Packaging is the process in which content that belongs together is bundled into a zip file. A file describing the content (called a
         manifest) is added so the receiving side can understand what to do with it. For transporting educational content (e.g. e-learning courses)
@@ -457,9 +457,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp1"><!-- --></a>
+      <a name="wp1"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Medium neutral content production</p>
       <p> It isn’t easy, producing educational content with XML technologies. At the beginning of the lifecycle are authors with hardly any IT
         affinity. In the middle we need to split their output into smaller sections and reassemble it into meaningful combinations. At the end we need
@@ -486,9 +486,9 @@
       <hr/>
       <br/>
 
-      <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+      <!-\- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\->
 
-      <a name="wp2"><!-- --></a>
+      <a name="wp2"><!-\- -\-></a>
       <p class="subkop">Whitepaper: Schemas for an XML standard</p>
       <p> When companies need to communicate a lot to get work done, they will sooner or later start thinking about automating this. In most cases
         this is a complicated and time-consuming process. You need to agree about the functionality, format and content of the messages, the technical
@@ -516,7 +516,7 @@
         </li>
       </ul>
       <br/>
-      <hr/>
+      <hr/>-->
 
     </div>
   </section>

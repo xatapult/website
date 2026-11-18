@@ -39,7 +39,7 @@
   <properties>
 
     <!-- Default page title (override this for specific pages if necessary): -->
-    <property id="page-title">Xatapult - Content Engineering</property>
+    <property id="page-title">Erik Siegel (Xatapult)</property>
 
     <!-- Phone and e-mail basics: -->
     <property id="phonenumber">+31-6-53260792</property>
@@ -56,9 +56,6 @@
     <property id="bankaccount">NL16&#160;ASNB&#160;0707&#160;2231&#160;21</property>
     <property id="bic">ASNBNL21</property>
     <property id="bank-name">ASN&#160;Bank</property>
-    <property id="vat-code">NL001654294B54</property>
-    <property id="kvk-code">02072375</property>
-
   </properties>
 
 </xwebgen-specification>

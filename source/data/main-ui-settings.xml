@@ -35,17 +35,17 @@
   <section id="info-column" href-transformer="xsl/convert-info-column.xsl">
     <infocolumn xmlns="">
 
-      <section xtlwg:lang="nl" title="Meer Xatapult:">
+      <section xtlwg:lang="nl" title="Meer informatie:">
         <entry href="en/index.html}">English version</entry>
         <entry href="http://www.linkedin.com/in/esiegel" newwindow="true">LinkedIn Erik</entry>
-        <entry href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" newwindow="true">CV</entry>
+        <entry href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" newwindow="true">cv</entry>
 
       </section>
 
-      <section xtlwg:lang="en" title="More Xatapult:">
+      <section xtlwg:lang="en" title="More information:">
         <entry href="../index.html">Dutch version</entry>
         <entry href="http://www.linkedin.com/in/esiegel" newwindow="true">LinkedIn Erik</entry>
-        <entry href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" newwindow="true">CV</entry>
+        <entry href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" newwindow="true">CV/resume</entry>
       </section>
       
       <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

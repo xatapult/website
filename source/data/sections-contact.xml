@@ -7,19 +7,20 @@
       <h1>Contactgegevens en informatie</h1>
 
       <p class="subkop">Erik Siegel</p>
-      <p>${address-line}</p>
-      <p>${postal-code}&#160;&#160;${city}</p>
+      <!--<p>${address-line}</p>
+      <p>${postal-code}&#160;&#160;${city}</p>-->
+      <p>${city}</p>
       
       <br/>
       <p>Tel: ${phonenumber}</p>
 
       <br/>
-      <p>Web: <a href="index.html">www.xatapult.nl</a></p>
+      <p>Web: <a href="index.html">https://xatapult.nl/</a></p>
       <p>Mail: <a href="mailto:${email}">${email}</a></p>
 
-      <br/>
+      <!--<br/>
       <p>${bank-name} (IBAN): ${bankaccount} (ten name van: R.E.&#160;Siegel, ${city})</p>
-
+-->
       <br/>
       <p><a href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">cv (Engelstalig)</a></p>
       
@@ -32,20 +33,21 @@
       <h1>Contact and information</h1>
 
       <p class="subkop">Erik Siegel</p>
-      <p>${address-line}</p>
+      <!--<p>${address-line}</p>
       <p>${postal-code}&#160;&#160;${city}</p>
-      <p>${country}</p>
+      <p>${country}</p>-->
+      <p>${city}, ${country}</p>
       
       <br/>
       <p>Phone: ${phonenumber}</p>
       
       <br/>
-      <p>Web: <a href="index.html">www.xatapult.nl</a></p>
+      <p>Web: <a href="index.html">https://xatapult.nl/en/</a></p>
       <p>Mail: <a href="mailto:${email}">${email}</a></p>
       
-      <br/>
+      <!--<br/>
       <p>Bank account (IBAN): ${bankaccount} (in the name of: R.E.&#160;Siegel, ${city}, ${country})</p>
-      <p>BIC (${bank-name}, ${country}): ${bic}</p>
+      <p>BIC (${bank-name}, ${country}): ${bic}</p>-->
       
       <br/>
       <p><a href="../resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">CV&#160;/ resume</a></p>

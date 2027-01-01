@@ -14,28 +14,29 @@
       <table class="noborder">
         <tr valign="top">
           <td class="noborder">
-            <p>Xatapult is het bedrijf van Erik&#160;Siegel.</p>
-            <br/>
-            <p>Ik specialiseer me in content engineering, XML verwerking en technische documentatie. Mijn bedrijf Xatapult helpt bedrijven die in deze
-              expertise of capaciteit te kort komen.</p>
-            <br/>
-            <p>Ik heb een technische IT achtergrond. Na zo'n 20 jaar voor diverse kleine en grote bedrijven gewerkt te hebben, ben ik in 2001 voor
-              mezelf begonnen. Sinds 2009 specialiseer ik me volledig in content engineering en XML.</p>
+
+            <p>Ik ben Erik&#160;Siegel en Xatapult was mijn bedrijf, gespecialiseerd in content engineering, XML-verwerking en technische
+              documentatie.</p>
 
             <br/>
-            <p>Ik zoek bewust naar projecten op alle niveau's: Van advies tot applicatie ontwikkeling. Praktische ervaring is belangrijk.</p>
+            <p>Ik heb een technische IT-achtergrond. Na zo'n 20 jaar voor diverse kleine en grote bedrijven gewerkt te hebben, ben ik in 2001 voor
+              mezelf begonnen. Sinds 2009 specialiseer ik me volledig in content engineering en XML. Daarnaast ben ik auteur van <a
+                href="publications.html">meerdere XML-gerelateerde boeken</a>.</p>
+
             <br/>
-            <p>Een belangrijke niet-technische vaardigheid is kunnen uitleggen en overbrengen in de vorm van documentatie of training. Ik ben de
-              auteur van twee XML technologie boeken.</p>
+            <p>Eind 2026 ben ik met pensioen gegaan, maar ik ben nog altijd beschikbaar voor afgebakende klussen. Heb je behoefte aan training of
+              coaching op het gebied van XML, XSLT, XProc, Schematron of W3C Schema? Of heb je een concrete ontwikkelklus in een van deze
+              technologieën? Neem dan gerust <a href="contact.html">contact</a> met me op.</p>
+
             <br/>
-            <p>Voor meer informatie zie mijn <a href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">CV</a> of mijn <a
-                href="https://www.linkedin.com/in/esiegel/" target="_blank">LinkedIn profiel</a>. </p>
+            <p>Bekijk voor meer informatie mijn <a href="resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">cv</a> of mijn <a
+                href="https://www.linkedin.com/in/esiegel/" target="_blank">LinkedIn-profiel</a>.</p>
+
           </td>
-          <td class="noborder" nowrap="yes"
-              >&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<img
-              src="images/erik2.jpg" alt="Erik Siegel" width="250px"/>
+          <td class="noborder" nowrap="yes">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<img src="images/erik2.jpg" alt="Erik Siegel"
+              width="250px"/>
             <p align="right">
-              <font size="-3" color="#999">(foto: Maaike&#160;Siegel)</font>
+              <font size="-3" color="#999">Foto: Maaike&#160;Siegel</font>
             </p>
           </td>
         </tr>
@@ -48,34 +49,35 @@
   <section id="home" xtlwg:lang="en">
     <div xmlns="http://www.w3.org/1999/xhtml">
 
-      <h1>Xatapult: Content Engineering</h1>
+      <h1>Erik Siegel (Xatapult)</h1>
       <br/>
 
       <table class="noborder">
         <tr valign="top">
           <td class="noborder">
-            <p>Xatapult is the company of Erik&#160;Siegel.</p>
+
+            <p>I am Erik&#160;Siegel and Xatapult was my company, specialising in content engineering, XML processing, and technical
+              documentation.</p>
+
             <br/>
-            <p>Content engineering, XML processing and technical documentation are the fields I specialize in. My company Xatapult supports companies
-              that either lack the knowledge or the capacity in these fields of expertise.</p>
+            <p>I have a technical IT background. After working for various small and large companies for about 20 years, I started my own business in
+              2001. Since 2009, I have focused exclusively on content engineering and XML. In addition, I am the author of <a href="publications.html"
+                >several XML-related books</a>.</p>
+
             <br/>
-            <p>I have a technical IT background. After 20 years working for several large and small companies, in jobs ranging from programmer to
-              architect, I started my own consulting company in 2001. Starting 2009, I specialized in content engineering and XML.</p>
+            <p>I retired at the end of 2026, but I am still available for well-defined projects. Are you looking for training or coaching in areas
+              such as XML, XSLT, XProc, Schematron, or W3C Schema? Or do you have a specific development project involving one of these technologies?
+              Feel free to <a href="contact.html">get in touch</a>.</p>
+
             <br/>
-            <p>I am deliberately looking for projects on all levels: from consulting to application development. Actual experience is important in
-              giving advice. </p>
-            <br/>
-            <p>My ability to explain things, either by providing training or writing technical documentation, is an important non-technical skill. I
-              am the author of two XML technology related books.</p>
-            <br/>
-            <p>For more detailed information see my <a href="../resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">CV</a> or <a
-                href="https://www.linkedin.com/in/esiegel/" target="_blank">LinkedIn profile</a>. </p>
+            <p>For more information, take a look at my <a href="../resources/Profile%20Xatapult-Erik%20Siegel.pdf" target="_blank">CV&#160;/
+                resume</a> or my <a href="https://www.linkedin.com/in/esiegel/" target="_blank">LinkedIn profile</a>.</p>
+
           </td>
-          <td class="noborder" nowrap="yes"
-              >&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<img
-              src="../images/erik2.jpg" alt="Erik Siegel" width="250px"/>
+          <td class="noborder" nowrap="yes">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<img src="../images/erik2.jpg" alt="Erik Siegel"
+              width="250px"/>
             <p align="right">
-              <font size="-3" color="#999">(Photo by Maaike&#160;Siegel)</font>
+              <font size="-3" color="#999">Photo: Maaike&#160;Siegel</font>
             </p>
           </td>
         </tr>
